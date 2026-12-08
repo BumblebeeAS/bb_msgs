@@ -1,2 +1,2 @@
 std_msgs/Header header
-int16[] values
+float32[] values # duty cycle, -1 to 1
